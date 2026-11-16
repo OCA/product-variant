@@ -7,6 +7,9 @@ from odoo.addons.base.tests.common import BaseCommon
 
 
 class TestProductPriceList(BaseCommon):
+    # Run the tests as the superuser, as before 20.0
+    _test_user_groups = None
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
@@ -124,12 +127,14 @@ class TestProductPriceList(BaseCommon):
                     Command.create(
                         {
                             "name": "Rule 20% on ipad product",
+                            # Since 20.0 the scope of the rule is computed: a
+                            # variant rule needs its template and no category
+                            "product_tmpl_id": cls.ipad_template.id,
                             "product_id": cls.ipad_product.id,
-                            "categ_id": cls.physical.id,
                             "min_quantity": 1,
                             "base": "list_price",
                             "applied_on": "0_product_variant",
-                            "compute_price": "formula",
+                            "compute_price": "discount",
                             "price_discount": 20,
                         },
                     ),
@@ -140,7 +145,7 @@ class TestProductPriceList(BaseCommon):
                             "applied_on": "1_product",
                             "min_quantity": 1,
                             "base": "list_price",
-                            "compute_price": "formula",
+                            "compute_price": "discount",
                             "price_discount": 10,
                         },
                     ),
@@ -151,8 +156,8 @@ class TestProductPriceList(BaseCommon):
                             "applied_on": "1_product",
                             "base": "list_price",
                             "min_quantity": 4,
-                            "compute_price": "percentage",
-                            "percent_price": 10,
+                            "compute_price": "discount",
+                            "price_discount": 10,
                         },
                     ),
                 ],

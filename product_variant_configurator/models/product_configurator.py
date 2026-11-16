@@ -38,7 +38,7 @@ class ProductConfigurator(models.AbstractModel):
     product_id = fields.Many2one(
         string="Product Variant", comodel_name="product.product"
     )
-    product_id_configurator_domain = fields.Binary(
+    product_id_configurator_domain = fields.Json(
         compute="_compute_product_id_configurator_domain",
         readonly=True,
         store=False,
@@ -71,7 +71,7 @@ class ProductConfigurator(models.AbstractModel):
         for rec in self:
             if not rec.product_tmpl_id._origin:
                 # no product template: allow any product
-                rec.product_id_configurator_domain = Domain.TRUE
+                rec.product_id_configurator_domain = list(Domain.TRUE)
             else:
                 domain, _cont = product_obj._build_attributes_domain(
                     rec.product_tmpl_id, rec.product_attribute_ids
@@ -298,7 +298,7 @@ class ProductConfigurator(models.AbstractModel):
                     )
                 )
                 product_template_attribute_values |= (
-                    existing_attribute_line.product_template_value_ids.filtered(  # noqa
+                    existing_attribute_line.product_template_value_ids.filtered(
                         lambda v, prod_attr_val=product_attribute_value: (
                             v.product_attribute_value_id == prod_attr_val
                         )

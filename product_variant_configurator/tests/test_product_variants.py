@@ -7,6 +7,9 @@ from odoo.addons.base.tests.common import BaseCommon
 
 
 class TestProductVariant(BaseCommon):
+    # Run the tests as the superuser, as before 20.0
+    _test_user_groups = None
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()

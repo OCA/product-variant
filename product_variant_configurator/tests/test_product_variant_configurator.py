@@ -9,6 +9,9 @@ from odoo.addons.base.tests.common import BaseCommon
 
 
 class TestProductVariantConfigurator(BaseCommon):
+    # Run the tests as the superuser, as before 20.0
+    _test_user_groups = None
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
@@ -289,7 +292,7 @@ class TestProductVariantConfigurator(BaseCommon):
         product.product_tmpl_id = self.product_template_empty_yes
         self.assertEqual(
             product.product_id_configurator_domain,
-            [("product_tmpl_id", "=", self.product_template_empty_yes.id)],
+            [["product_tmpl_id", "=", self.product_template_empty_yes.id]],
         )
 
     def test_templ_name_search(self):
@@ -378,7 +381,7 @@ class TestProductVariantConfigurator(BaseCommon):
             product.product_attribute_ids = [Command.create(product_attribute_vals)]
             product._onchange_product_attribute_ids_configurator()
             self.assertTrue(
-                ("product_tmpl_id", "=", self.product_template_yes.id)
+                ["product_tmpl_id", "=", self.product_template_yes.id]
                 in product.product_id_configurator_domain
             )
 
@@ -403,13 +406,13 @@ class TestProductVariantConfigurator(BaseCommon):
             "product_tmpl_id": self.product_template_yes.id,
             "attribute_id": self.attribute1.id,
             "value_id": self.value1.id,
-            "owner_model": "res.partner",
+            "owner_model": "product.product",
             "owner_id": int(product.id),
         }
         product.product_attribute_ids = [Command.create(product_attribute_vals)]
         product._onchange_product_attribute_ids_configurator()
         self.assertTrue(
-            ("product_tmpl_id", "=", self.product_template_yes.id)
+            ["product_tmpl_id", "=", self.product_template_yes.id]
             in product.product_id_configurator_domain
         )
 
