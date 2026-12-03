@@ -140,6 +140,47 @@ class TestProductVariantPrice(BaseCommon):
         for variant in self.product_blue.product_tmpl_id.product_variant_ids:
             self.assertEqual(self.product_blue.list_price, variant.lst_price)
 
+    def test_add_attribute_value_keeps_variant_prices(self):
+        self.product_blue.lst_price = 2000.00
+        self.product_red.lst_price = 2500.00
+        green = self.attribute_value.create(
+            {"name": "Green", "attribute_id": self.att_color.id}
+        )
+        self.product_template.attribute_line_ids.write({"value_ids": [(4, green.id)]})
+        self.assertEqual(self.product_blue.fix_price, 2000.00)
+        self.assertEqual(self.product_red.fix_price, 2500.00)
+        product_green = self.product_template.product_variant_ids - (
+            self.product_blue + self.product_red
+        )
+        self.assertEqual(product_green.fix_price, self.product_template.list_price)
+
+    def test_add_attribute_keeps_variant_prices(self):
+        self.product_blue.lst_price = 2000.00
+        self.product_red.lst_price = 2500.00
+        att_size = self.attribute.create(
+            {
+                "name": "size_test",
+                "create_variant": "no_variant",
+                "value_ids": [(0, 0, {"name": "S"}), (0, 0, {"name": "M"})],
+            }
+        )
+        self.product_template.write(
+            {
+                "attribute_line_ids": [
+                    (
+                        0,
+                        0,
+                        {
+                            "attribute_id": att_size.id,
+                            "value_ids": [(6, 0, att_size.value_ids.ids)],
+                        },
+                    )
+                ]
+            }
+        )
+        self.assertEqual(self.product_blue.fix_price, 2000.00)
+        self.assertEqual(self.product_red.fix_price, 2500.00)
+
     def test_price_extra_test_disabled(self):
         from odoo.tools import config
 

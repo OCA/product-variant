@@ -16,7 +16,8 @@ class ProductTemplate(models.Model):
     def _create_variant_ids(self):
         res = super()._create_variant_ids()
         for tmpl in self:
-            tmpl.product_variant_ids.with_context(skip_update_fix_price=True).write(
+            variants = tmpl.product_variant_ids.filtered(lambda p: not p.fix_price)
+            variants.with_context(skip_update_fix_price=True).write(
                 {"fix_price": tmpl.list_price}
             )
         return res
