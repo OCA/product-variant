@@ -12,12 +12,15 @@ class ProductProduct(models.Model):
 
     @api.model_create_multi
     def create(self, vals_list):
-        """Name the template of a variant created without template.
+        """Keep ``name``, now required on the variant, consistent with its template.
 
-        ``name`` being a field of the variant, the template created by
-        ``_inherits`` (e.g. from a ``product.product`` XML record) would
-        otherwise have no name.
+        A variant created without template gets a template with its name
+        (``_inherits`` would create it without one, e.g. for a
+        ``product.product`` XML record). A variant created for a template
+        without name (e.g. by ``_create_product_variant`` for dynamic
+        attributes) takes the name of its template.
         """
+        vals_list = [dict(vals) for vals in vals_list]
         to_create = [
             vals
             for vals in vals_list
@@ -39,4 +42,14 @@ class ProductProduct(models.Model):
             )
             for vals, template in zip(to_create, templates, strict=True):
                 vals["product_tmpl_id"] = template.id
+        nameless = [
+            vals
+            for vals in vals_list
+            if not vals.get("name") and vals.get("product_tmpl_id")
+        ]
+        templates = self.env["product.template"].browse(
+            [vals["product_tmpl_id"] for vals in nameless]
+        )
+        for vals, template in zip(nameless, templates, strict=True):
+            vals["name"] = template.name
         return super().create(vals_list)
