@@ -9,34 +9,43 @@ msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-11-30 03:46+0000\n"
-"PO-Revision-Date: 2017-11-30 03:46+0000\n"
-"Last-Translator: OCA Transbot <transbot@odoo-community.org>, 2017\n"
+"PO-Revision-Date: 2026-12-14 18:46+0000\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: Galician (https://www.transifex.com/oca/teams/23907/gl/)\n"
 "Language: gl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__product_variant_count
+#, fuzzy
 msgid "# Product Variants"
-msgstr ""
+msgstr "# Variantes de produto"
 
 #. module: product_variant_configurator
 #: model_terms:ir.ui.view,arch_db:product_variant_configurator.product_attribute_view_form
+#, fuzzy
 msgid ""
 "<strong>Info:</strong> You can now manage the variant creation from the "
 "Product Template level"
 msgstr ""
+"<strong>Info:</strong> Agora pode xestionar a creación de variantes desde o "
+"nivel de Modelo de produto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__description_sale
+#, fuzzy
 msgid ""
 "A description of the Product that you want to communicate to your customers. "
 "This description will be copied to every Sales Order, Delivery Order and "
 "Customer Invoice/Credit Note"
 msgstr ""
+"Unha descrición do produto que queira mostrar aos seus clientes. Esta "
+"descrición copiarase en cada pedido de venda, albará e factura ou factura "
+"rectificativa do cliente."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__is_storable
@@ -45,29 +54,34 @@ msgstr ""
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__account_tag_ids
+#, fuzzy
 msgid "Account Tags"
-msgstr ""
+msgstr "Etiquetas de conta"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator_attribute__attribute_id
+#, fuzzy
 msgid "Attribute"
-msgstr ""
+msgstr "Atributo"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator_attribute__price_extra
+#, fuzzy
 msgid "Attribute Price Extra"
-msgstr ""
+msgstr "Atributo de prezo extra"
 
 #. module: product_variant_configurator
 #: model:ir.model,name:product_variant_configurator.model_product_attribute_value
+#, fuzzy
 msgid "Attribute Value"
-msgstr ""
+msgstr "Valor do atributo"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator__can_create_product
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__can_create_product
+#, fuzzy
 msgid "Can Create Product"
-msgstr ""
+msgstr "Pode crear produto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__route_from_categ_ids
@@ -78,53 +92,64 @@ msgstr ""
 #. odoo-python
 #: code:addons/product_variant_configurator/models/product_category.py:0
 #: code:addons/product_variant_configurator/models/product_template.py:0
+#, fuzzy
 msgid "Change warning!"
-msgstr ""
+msgstr "Aviso de cambio!"
 
 #. module: product_variant_configurator
 #. odoo-python
 #: code:addons/product_variant_configurator/models/product_category.py:0
 #: code:addons/product_variant_configurator/models/product_template.py:0
+#, fuzzy
 msgid "Changing this parameter may cause automatic variants creation"
-msgstr ""
+msgstr "Cambiar este parámetro pode causar a creación automática de variantes"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__color
+#, fuzzy
 msgid "Color Index"
-msgstr ""
+msgstr "Índice de cores"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__combo_ids
+#, fuzzy
 msgid "Combo Choices"
-msgstr ""
+msgstr "Opcións de combinacións"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__uom_category_id
+#, fuzzy
 msgid ""
 "Conversion between Units of Measure can only occur if they belong to the "
 "same category. The conversion will be made based on the ratios."
 msgstr ""
+"A conversión entre unidades de medida só pode producirse se pertencen á "
+"mesma categoría. A conversión basearase nos factores establecidos."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__cost_currency_id
+#, fuzzy
 msgid "Cost Currency"
-msgstr ""
+msgstr "Moeda do custo"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__service_tracking
+#, fuzzy
 msgid "Create on Order"
-msgstr ""
+msgstr "Crear no pedido"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator__create_product_variant
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__create_product_variant
+#, fuzzy
 msgid "Create product now!"
-msgstr ""
+msgstr "Crear produto agora!"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator_attribute__create_uid
@@ -138,8 +163,9 @@ msgstr "Creado en"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__currency_id
+#, fuzzy
 msgid "Currency"
-msgstr ""
+msgstr "Moeda"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__sale_delay
@@ -148,25 +174,33 @@ msgstr ""
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__supplier_taxes_id
+#, fuzzy
 msgid "Default taxes used when buying the product"
-msgstr ""
+msgstr "Impostos predeterminados usados ao comprar o produto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__taxes_id
+#, fuzzy
 msgid "Default taxes used when selling the product"
-msgstr ""
+msgstr "Impostos predeterminados usados ao vender o produto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__uom_id
+#, fuzzy
 msgid "Default unit of measure used for all stock operations."
 msgstr ""
+"Unidade de medida predeterminada utilizada para todas as operacións de "
+"existencias."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__uom_po_id
+#, fuzzy
 msgid ""
 "Default unit of measure used for purchase orders. It must be in the same "
 "category as the default unit of measure."
 msgstr ""
+"Unidade de medida predeterminada utilizada para os pedidos de compra. Debe "
+"estar na mesma categoría que a unidade de medida predeterminada."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__sale_delay
@@ -185,8 +219,9 @@ msgstr ""
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__description
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "Descrición"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__description_pickingout
@@ -205,18 +240,21 @@ msgstr ""
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator_attribute__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields.selection,name:product_variant_configurator.selection__product_template__no_create_variants__yes
+#, fuzzy
 msgid "Don't create them automatically"
-msgstr ""
+msgstr "Non crealas automaticamente"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_category__no_create_variants
+#, fuzzy
 msgid "Don't create variants automatically"
-msgstr ""
+msgstr "Non crear variantes automaticamente"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__tracking
@@ -225,30 +263,37 @@ msgstr ""
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__property_account_expense_id
+#, fuzzy
 msgid "Expense Account"
-msgstr ""
+msgstr "Conta de gastos"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__is_favorite
+#, fuzzy
 msgid "Favorite"
-msgstr ""
+msgstr "Favorito"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__fiscal_country_codes
+#, fuzzy
 msgid "Fiscal Country Codes"
-msgstr ""
+msgstr "Códigos de país fiscal"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__sequence
+#, fuzzy
 msgid "Gives the sequence order when displaying a product list"
-msgstr ""
+msgstr "Proporciona a orde de secuencia ao mostrar unha lista de produtos"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__type
+#, fuzzy
 msgid ""
 "Goods are tangible materials and merchandise you provide.\n"
 "A service is a non-material product you provide."
 msgstr ""
+"Os bens son produtos materiais tangibles que vostede proporciona.\n"
+"Os servizos son produtos inmateriais que vostede proporciona."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator_attribute__id
@@ -262,8 +307,9 @@ msgstr ""
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__property_account_income_id
+#, fuzzy
 msgid "Income Account"
-msgstr ""
+msgstr "Conta de ingresos"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__property_stock_inventory
@@ -272,27 +318,36 @@ msgstr ""
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__invoice_policy
+#, fuzzy
 msgid "Invoicing Policy"
-msgstr ""
+msgstr "Política de facturación"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__has_configurable_attributes
+#, fuzzy
 msgid "Is a configurable product"
-msgstr ""
+msgstr "É un produto configurable"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__property_account_income_id
+#, fuzzy
 msgid ""
 "Keep this field empty to use the default value from the product category."
 msgstr ""
+"Manteña este campo baleiro para usar o valor predeterminado da categoría do "
+"produto."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__property_account_expense_id
+#, fuzzy
 msgid ""
 "Keep this field empty to use the default value from the product category. If "
 "anglo-saxon accounting with automated valuation method is configured, the "
 "expense account on the product category will be used."
 msgstr ""
+"Manteña este campo baleiro para usar o valor predeterminado da categoría de "
+"produto. Se se configura a contabilidade anglosaxoa co método de valoración "
+"automatizado, utilizarase a conta de gastos na categoría de produto."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator_attribute__write_uid
@@ -306,8 +361,9 @@ msgstr "Última actualización en"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__list_price
+#, fuzzy
 msgid "List Price"
-msgstr ""
+msgstr "Prezo de tarifa"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__location_id
@@ -316,6 +372,7 @@ msgstr ""
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__service_type
+#, fuzzy
 msgid ""
 "Manually set quantities on order: Invoice based on the manually entered "
 "quantity, without creating an analytic account.\n"
@@ -324,149 +381,189 @@ msgid ""
 "Create a task and track hours: Create a task on the sales order validation "
 "and track the work hours."
 msgstr ""
+"Estableza manualmente as cantidades no pedido: a factura baséase na "
+"cantidade entregada manualmente, sen crear unha conta analítica.\n"
+"Follas de horas no contrato: a factura baséase nas horas rexistradas nas "
+"follas de horas relacionadas.\n"
+"Crear unha tarefa e rastrexar as horas: crea unha tarefa na validación do "
+"pedido de venda e fai un seguimento das horas traballadas."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__sale_line_warn_msg
+#, fuzzy
 msgid "Message for Sales Order Line"
-msgstr ""
+msgstr "Mensaxe para a liña do pedido de venda"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__optional_product_ids
+#, fuzzy
 msgid "Optional Products"
-msgstr ""
+msgstr "Produtos opcionais"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__optional_product_ids
+#, fuzzy
 msgid ""
 "Optional Products are suggested whenever the customer hits *Add to Cart* "
 "(cross-sell strategy, e.g. for computers: warranty, software, etc.)."
 msgstr ""
+"Os produtos opcionais aparecen como suxestións cada vez que o cliente preme "
+"en \"Engadir á carriña\" (estratexia de venda cruzada; p. ex., no caso dos "
+"ordenadores: garantía, software, etc.)."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__invoice_policy
+#, fuzzy
 msgid ""
 "Ordered Quantity: Invoice quantities ordered by the customer.\n"
 "Delivered Quantity: Invoice quantities delivered to the customer."
 msgstr ""
+"Cantidade pedida: facturar as cantidades pedidas polo cliente.\n"
+"Cantidade entregada: facturar as cantidades entregadas ao cliente."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator_attribute__owner_id
+#, fuzzy
 msgid "Owner"
-msgstr ""
+msgstr "Propietario"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator_attribute__owner_model
+#, fuzzy
 msgid "Owner Model"
-msgstr ""
+msgstr "Modelo propietario"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator_attribute__possible_value_ids
+#, fuzzy
 msgid "Possible Value"
-msgstr ""
+msgstr "Valor posible"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator__price_extra
+#, fuzzy
 msgid "Price Extra"
-msgstr ""
+msgstr "Prezo extra"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_configurator__price_extra
+#, fuzzy
 msgid ""
 "Price Extra: Extra price for the variant with the currently selected "
 "attributes values on sale price. eg. 200 price extra, 1000 + 200 = 1200."
 msgstr ""
+"Prezo extra: prezo extra da variante sobre o prezo de venda cos valores dos "
+"atributos actualmente seleccionados. Ex. prezo extra 200, 1000 + 200 = 1200."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_configurator_attribute__price_extra
+#, fuzzy
 msgid ""
 "Price Extra: Extra price for the variant with this attribute value on sale "
 "price. eg. 200 price extra, 1000 + 200 = 1200."
 msgstr ""
+"Prezo extra: prezo extra da variante sobre o prezo de venda con este valor "
+"de atributo. Ex. prezo extra 200, 1000 + 200 = 1200."
 
 #. module: product_variant_configurator
 #: model:ir.model,name:product_variant_configurator.model_product_pricelist
+#, fuzzy
 msgid "Pricelist"
-msgstr ""
+msgstr "Tarifa"
 
 #. module: product_variant_configurator
 #: model:ir.model,name:product_variant_configurator.model_product_template
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__product_variant_id
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__attribute_line_ids
+#, fuzzy
 msgid "Product Attributes"
-msgstr ""
+msgstr "Atributos do produto"
 
 #. module: product_variant_configurator
 #: model:ir.model,name:product_variant_configurator.model_product_category
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__categ_id
+#, fuzzy
 msgid "Product Category"
-msgstr ""
+msgstr "Categoría de produto"
 
 #. module: product_variant_configurator
 #: model:ir.model,name:product_variant_configurator.model_product_configurator
+#, fuzzy
 msgid "Product Configurator"
-msgstr ""
+msgstr "Configurador de produtos"
 
 #. module: product_variant_configurator
 #: model:ir.model,name:product_variant_configurator.model_product_configurator_attribute
+#, fuzzy
 msgid "Product Configurator Attribute"
-msgstr ""
+msgstr "Atributo do configurador de produto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator__product_id_configurator_domain
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__product_id_configurator_domain
+#, fuzzy
 msgid "Product Id Configurator Domain"
-msgstr ""
+msgstr "Dominio do configurador do ID de produto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator__product_tmpl_id
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator_attribute__product_tmpl_id
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__product_tmpl_id
 #: model_terms:ir.ui.view,arch_db:product_variant_configurator.product_variants_view
+#, fuzzy
 msgid "Product Template"
-msgstr ""
+msgstr "Modelo de produto"
 
 #. module: product_variant_configurator
 #: model:ir.model,name:product_variant_configurator.model_product_template_attribute_line
+#, fuzzy
 msgid "Product Template Attribute Line"
-msgstr ""
+msgstr "Liña de atributo do modelo de produto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__product_tooltip
+#, fuzzy
 msgid "Product Tooltip"
-msgstr ""
+msgstr "Información sobre ferramentas do produto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__type
+#, fuzzy
 msgid "Product Type"
-msgstr ""
+msgstr "Tipo de produto"
 
 #. module: product_variant_configurator
 #: model:ir.model,name:product_variant_configurator.model_product_product
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator__product_id
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__product_id
+#, fuzzy
 msgid "Product Variant"
-msgstr ""
+msgstr "Variante de produto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator__product_attribute_ids
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__product_attribute_ids
+#, fuzzy
 msgid "Product attributes"
-msgstr ""
+msgstr "Atributos de produto"
 
 #. module: product_variant_configurator
 #. odoo-python
 #: code:addons/product_variant_configurator/models/product_configurator.py:0
+#, fuzzy
 msgid "Product not created!"
-msgstr ""
+msgstr "Produto non creado!"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__property_stock_production
@@ -475,48 +572,57 @@ msgstr ""
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__product_variant_ids
+#, fuzzy
 msgid "Products"
-msgstr ""
+msgstr "Produtos"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__product_properties
+#, fuzzy
 msgid "Properties"
-msgstr ""
+msgstr "Propiedades"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__purchase_ok
+#, fuzzy
 msgid "Purchase"
-msgstr ""
+msgstr "Compra"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__description_purchase
+#, fuzzy
 msgid "Purchase Description"
-msgstr ""
+msgstr "Descrición de compra"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__supplier_taxes_id
+#, fuzzy
 msgid "Purchase Taxes"
-msgstr ""
+msgstr "Impostos de compra"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__uom_po_id
+#, fuzzy
 msgid "Purchase Unit"
-msgstr ""
+msgstr "Unidade de compra"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__expense_policy
+#, fuzzy
 msgid "Re-Invoice Costs"
-msgstr ""
+msgstr "Volver a facturar os custos"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__visible_expense_policy
+#, fuzzy
 msgid "Re-Invoice Policy visible"
-msgstr ""
+msgstr "Política de refacturación visible"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_template_attribute_line__required
+#, fuzzy
 msgid "Required"
-msgstr ""
+msgstr "Obrigatorio"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__responsible_id
@@ -535,88 +641,114 @@ msgstr ""
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__sale_ok
+#, fuzzy
 msgid "Sales"
-msgstr ""
+msgstr "Vendas"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__description_sale
+#, fuzzy
 msgid "Sales Description"
-msgstr ""
+msgstr "Descrición de vendas"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__sale_line_warn
+#, fuzzy
 msgid "Sales Order Line"
-msgstr ""
+msgstr "Liña de pedido de venda"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__taxes_id
+#, fuzzy
 msgid "Sales Taxes"
-msgstr ""
+msgstr "Impostos de vendas"
 
 #. module: product_variant_configurator
 #: model_terms:ir.ui.view,arch_db:product_variant_configurator.product_variants_view
+#, fuzzy
 msgid "Select a template for a variant. Keep empty for a new full product."
 msgstr ""
+"Seleccione un modelo para unha variante. Déixeo baleiro para crear un "
+"produto totalmente novo."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__sale_line_warn
+#, fuzzy
 msgid ""
 "Selecting the \"Warning\" option will notify user with the message, "
 "Selecting \"Blocking Message\" will throw an exception with the message and "
 "block the flow. The Message has to be written in the next field."
 msgstr ""
+"Se selecciona a opción \"Advertencia\" notificarase aos usuarios coa "
+"mensaxe; se selecciona \"Mensaxe de bloqueo\" lanzarase unha excepción coa "
+"mensaxe e bloquearase o fluxo. A mensaxe debe escribirse no seguinte campo."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__sequence
+#, fuzzy
 msgid "Sequence"
-msgstr ""
+msgstr "Secuencia"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__product_tag_ids
+#, fuzzy
 msgid "Tags"
-msgstr ""
+msgstr "Etiquetas"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__account_tag_ids
+#, fuzzy
 msgid ""
 "Tags to be set on the base and tax journal items created for this product."
 msgstr ""
+"Etiquetas que deben establecerse nos apuntes contables base e de impostos "
+"creados para este produto."
 
 #. module: product_variant_configurator
 #: model:ir.model.constraint,message:product_variant_configurator.constraint_product_template_attribute_line_product_attribute_uniq
+#, fuzzy
 msgid "The attribute already exists for this product"
-msgstr ""
+msgstr "O atributo xa existe para este produto"
 
 #. module: product_variant_configurator
 #. odoo-python
 #: code:addons/product_variant_configurator/models/product_product.py:0
+#, fuzzy
 msgid "There's another product with the same attributes."
-msgstr ""
+msgstr "Hai outro produto cos mesmos atributos."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_category__no_create_variants
+#, fuzzy
 msgid ""
 "This check disables the automatic creation of product variants for all the "
 "products of this category."
 msgstr ""
+"Esta caixa desactiva a creación automática de variantes de produto para "
+"todos os produtos desta categoría."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__price_extra
+#, fuzzy
 msgid "This is the sum of the extra price of all attributes"
-msgstr ""
+msgstr "Esta é a suma dos prezos adicionais de todos os atributos"
 
 #. module: product_variant_configurator
 #: model_terms:ir.ui.view,arch_db:product_variant_configurator.product_variants_view_2
+#, fuzzy
 msgid "This product already exists."
-msgstr ""
+msgstr "Este produto xa existe."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__no_create_variants
 #: model:ir.model.fields,help:product_variant_configurator.field_product_template__no_create_variants
+#, fuzzy
 msgid ""
 "This selection defines if variants for all attribute combinations are going "
 "to be created automatically at saving time."
 msgstr ""
+"Esta selección define se as variantes para todas as combinacións de "
+"atributos se van crear automaticamente no momento de gardar."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__property_stock_production
@@ -646,8 +778,9 @@ msgstr ""
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__service_type
+#, fuzzy
 msgid "Track Service"
-msgstr ""
+msgstr "Seguimento do servizo"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__tracking
@@ -656,45 +789,56 @@ msgstr ""
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__uom_id
+#, fuzzy
 msgid "Unit of Measure"
-msgstr ""
+msgstr "Unidade de medida"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__uom_name
+#, fuzzy
 msgid "Unit of Measure Name"
-msgstr ""
+msgstr "Nome da unidade de medida"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__uom_category_id
+#, fuzzy
 msgid "UoM Category"
-msgstr ""
+msgstr "Categoría de UdM"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields.selection,name:product_variant_configurator.selection__product_template__no_create_variants__no
+#, fuzzy
 msgid "Use Odoo's default variant management"
-msgstr ""
+msgstr "Usar a xestión de variantes predeterminada de Odoo"
 
 #. module: product_variant_configurator
 #: model:res.groups,name:product_variant_configurator.group_product_variant_extended_description
+#, fuzzy
 msgid "Use extended description when having product attributes"
-msgstr ""
+msgstr "Utilizar descrición extensa ao ter atributos de produto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields.selection,name:product_variant_configurator.selection__product_template__no_create_variants__empty
+#, fuzzy
 msgid "Use the category value"
-msgstr ""
+msgstr "Utilizar o valor da categoría"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__valid_product_template_attribute_line_ids
+#, fuzzy
 msgid "Valid Product Attribute Lines"
-msgstr ""
+msgstr "Liñas do atributo de produtos válidos"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__expense_policy
+#, fuzzy
 msgid ""
 "Validated expenses, vendor bills, or stock pickings (set up to track costs) "
 "can be invoiced to the customer at either cost or sales price."
 msgstr ""
+"Pode facturar de novo a un cliente gastos validados, facturas de provedor ou "
+"albarás de existencias (configurados para o seguimento de custos), polo seu "
+"custo ou a prezo de venda."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__lot_valuated
@@ -703,39 +847,46 @@ msgstr ""
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator_attribute__value_id
+#, fuzzy
 msgid "Value"
-msgstr ""
+msgstr "Valor"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__price_extra
+#, fuzzy
 msgid "Variant Price Extra"
-msgstr ""
+msgstr "Prezo adicional da variante"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__variant_seller_ids
+#, fuzzy
 msgid "Variant Seller"
-msgstr ""
+msgstr "Variante do vendedor"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__no_create_variants
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_template__no_create_variants
+#, fuzzy
 msgid "Variant creation"
-msgstr ""
+msgstr "Creación de variante"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__seller_ids
+#, fuzzy
 msgid "Vendors"
-msgstr ""
+msgstr "Provedores"
 
 #. module: product_variant_configurator
 #: model:ir.model,name:product_variant_configurator.model_ir_ui_view
+#, fuzzy
 msgid "View"
-msgstr ""
+msgstr "Vista"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__volume_uom_name
+#, fuzzy
 msgid "Volume unit of measure label"
-msgstr ""
+msgstr "Etiqueta da unidade de medida de volume"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__warehouse_id
@@ -744,16 +895,20 @@ msgstr ""
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__weight_uom_name
+#, fuzzy
 msgid "Weight unit of measure label"
-msgstr ""
+msgstr "Etiqueta da unidade de medida de peso"
 
 #. module: product_variant_configurator
 #. odoo-python
 #: code:addons/product_variant_configurator/models/product_product.py:0
+#, fuzzy
 msgid ""
 "You have to fill the following attributes:\n"
 "%s"
 msgstr ""
+"Ten que encher os seguintes atributos:\n"
+"%s"
 
 #~ msgid "Last Modified on"
 #~ msgstr "Modificado por última vez o"
