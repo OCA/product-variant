@@ -6,49 +6,60 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 21:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: product_variant_specific_description
 #: model_terms:ir.ui.view,arch_db:product_variant_specific_description.product_template_only_form_view
+#, fuzzy
 msgid ""
 "<i class=\"fa fa-info-circle\"/> This field is maintained in the product "
 "variant form."
 msgstr ""
+"<i class=\"fa fa-info-circle\"/> Este campo mantense no formulario da "
+"variante do produto."
 
 #. module: product_variant_specific_description
 #: model:ir.model.fields,field_description:product_variant_specific_description.field_product_product__description
 #: model:ir.model.fields,field_description:product_variant_specific_description.field_product_template__description
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "Descrición"
 
 #. module: product_variant_specific_description
 #: model_terms:ir.ui.view,arch_db:product_variant_specific_description.product_template_only_form_view
+#, fuzzy
 msgid "Go to Product Variant"
-msgstr ""
+msgstr "Ir á variante de produto"
 
 #. module: product_variant_specific_description
 #: model_terms:ir.ui.view,arch_db:product_variant_specific_description.product_variant_easy_edit_view
+#, fuzzy
 msgid "Internal Notes"
-msgstr ""
+msgstr "Notas internas"
 
 #. module: product_variant_specific_description
 #: model:ir.model.fields,field_description:product_variant_specific_description.field_product_product__is_system_multi_lang
 #: model:ir.model.fields,field_description:product_variant_specific_description.field_product_template__is_system_multi_lang
+#, fuzzy
 msgid "Is System Multi Lang"
-msgstr ""
+msgstr "O sistema é multilingüe"
 
 #. module: product_variant_specific_description
 #: model:ir.model,name:product_variant_specific_description.model_product_template
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: product_variant_specific_description
 #: model:ir.model,name:product_variant_specific_description.model_product_product
+#, fuzzy
 msgid "Product Variant"
-msgstr ""
+msgstr "Variante de produto"
