@@ -4,3 +4,4 @@
 - [Heliconia Solutions Pvt. Ltd.](https://www.heliconia.io)
   - Bhavesh Heliconia
 - Nils Coenen \<<nils.coenen@nico-solutions.de>\>
+- Jasmin Solanki \<<jasmin.solanki@forgeflow.com>\>

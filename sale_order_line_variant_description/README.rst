@@ -21,19 +21,24 @@ Sale order line variant description
     :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
     :alt: License: AGPL-3
 .. |badge3| image:: https://img.shields.io/badge/github-OCA%2Fproduct--variant-lightgray.png?logo=github
-    :target: https://github.com/OCA/product-variant/tree/19.0/sale_order_line_variant_description
+    :target: https://github.com/OCA/product-variant/tree/20.0/sale_order_line_variant_description
     :alt: OCA/product-variant
 .. |badge4| image:: https://img.shields.io/badge/weblate-Translate%20me-F47D42.png
-    :target: https://translation.odoo-community.org/projects/product-variant-19-0/product-variant-19-0-sale_order_line_variant_description
+    :target: https://translation.odoo-community.org/projects/product-variant-20-0/product-variant-20-0-sale_order_line_variant_description
     :alt: Translate me on Weblate
 .. |badge5| image:: https://img.shields.io/badge/runboat-Try%20me-875A7B.png
-    :target: https://runboat.odoo-community.org/builds?repo=OCA/product-variant&target_branch=19.0
+    :target: https://runboat.odoo-community.org/builds?repo=OCA/product-variant&target_branch=20.0
     :alt: Try me on Runboat
 
 |badge1| |badge2| |badge3| |badge4| |badge5|
 
 This module allows to specify different sale description values for each
 product variant and use them on the sale order lines as their names.
+
+The variant description is edited in the product variant form (the
+standard one, since Odoo 20 no longer has a dedicated simplified variant
+form). When it is set, it replaces the whole default description of the
+sale order line; otherwise the standard Odoo description is used.
 
 **Table of contents**
 
@@ -46,7 +51,7 @@ Bug Tracker
 Bugs are tracked on `GitHub Issues <https://github.com/OCA/product-variant/issues>`_.
 In case of trouble, please check there if your issue has already been reported.
 If you spotted it first, help us to smash it by providing a detailed and welcomed
-`feedback <https://github.com/OCA/product-variant/issues/new?body=module:%20sale_order_line_variant_description%0Aversion:%2019.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**>`_.
+`feedback <https://github.com/OCA/product-variant/issues/new?body=module:%20sale_order_line_variant_description%0Aversion:%2020.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**>`_.
 
 Do not contact contributors directly about support or help with technical issues.
 
@@ -69,6 +74,7 @@ Contributors
   - Bhavesh Heliconia
 
 - Nils Coenen <nils.coenen@nico-solutions.de>
+- Jasmin Solanki <jasmin.solanki@forgeflow.com>
 
 Maintainers
 -----------
@@ -83,6 +89,6 @@ OCA, or the Odoo Community Association, is a nonprofit organization whose
 mission is to support the collaborative development of Odoo features and
 promote its widespread use.
 
-This module is part of the `OCA/product-variant <https://github.com/OCA/product-variant/tree/19.0/sale_order_line_variant_description>`_ project on GitHub.
+This module is part of the `OCA/product-variant <https://github.com/OCA/product-variant/tree/20.0/sale_order_line_variant_description>`_ project on GitHub.
 
 You are welcome to contribute. To learn how please visit https://odoo-community.org/page/Contribute.
