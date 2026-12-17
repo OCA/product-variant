@@ -9,6 +9,8 @@ from odoo.addons.base.tests.common import BaseCommon
 
 @tagged("post_install", "-at_install")
 class TestArchiveAttributeValue(BaseCommon):
+    _test_user_groups = None
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
@@ -73,7 +75,7 @@ class TestArchiveAttributeValue(BaseCommon):
             ]
         )
         cls.red_pen = pen_template_value.ptav_product_variant_ids
-        cls.order = cls.env.ref("sale.sale_order_1")
+        cls.order = cls.env["sale.order"].create({"partner_id": cls.partner.id})
 
     @classmethod
     def _create_sale_order_lines(cls, products):
