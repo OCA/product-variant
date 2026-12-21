@@ -3,6 +3,7 @@
 
 
 from odoo import api, fields, models
+from odoo.fields import Domain
 
 
 class ProductTemplate(models.Model):
@@ -54,6 +55,9 @@ class ProductTemplate(models.Model):
                 template.product_variant_ids.description = template.description
 
     def _search_description(self, operator, value):
+        # Negated by the ORM, to exclude templates having any variant that matches
+        if operator in Domain.NEGATIVE_OPERATORS:
+            return NotImplemented
         return [("product_variant_ids.description", operator, value)]
 
     def open_product_variant(self):
