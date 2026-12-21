@@ -62,6 +62,7 @@ Contributors
 ------------
 
 - Lois Rilo <lois.rilo@forgeflow.com>
+- Jasmin Solanki <jasmin.solanki@forgeflow.com>
 
 Maintainers
 -----------

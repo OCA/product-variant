@@ -22,6 +22,16 @@ class ProductTemplate(models.Model):
         for rec in self:
             rec.is_system_multi_lang = is_multi_lang
 
+    @api.model_create_multi
+    def create(self, vals_list):
+        templates = super().create(vals_list)
+        # Variants created with the template get no description when there are
+        # several of them, as the template one is only computed from a unique variant
+        for template, vals in zip(templates, vals_list, strict=True):
+            if vals.get("description") and len(template.product_variant_ids) > 1:
+                template.product_variant_ids.description = vals["description"]
+        return templates
+
     def _prepare_variant_values(self, combination):
         variant_dict = super()._prepare_variant_values(combination)
         variant_dict["description"] = self.description
