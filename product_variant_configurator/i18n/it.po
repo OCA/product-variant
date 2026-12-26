@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2017-12-30 08:37+0000\n"
-"PO-Revision-Date: 2026-11-15 14:46+0000\n"
+"PO-Revision-Date: 2026-12-26 16:21+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: Italian (https://www.transifex.com/oca/teams/23907/it/)\n"
 "Language: it\n"
@@ -49,6 +49,7 @@ msgstr ""
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__is_storable
 msgid "A storable product is a product for which you manage stock."
 msgstr ""
+"Un prodotto stoccabile è un prodotto per il quale si gestisce il magazzino."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__account_tag_ids
@@ -79,7 +80,7 @@ msgstr "Può creare il prodotto"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__route_from_categ_ids
 msgid "Category Routes"
-msgstr ""
+msgstr "Rotte di categoria"
 
 #. module: product_variant_configurator
 #. odoo-python
@@ -104,7 +105,7 @@ msgstr "Indice colore"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__combo_ids
 msgid "Combo Choices"
-msgstr ""
+msgstr "Scelte combo"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__company_id
@@ -117,6 +118,8 @@ msgid ""
 "Conversion between Units of Measure can only occur if they belong to the "
 "same category. The conversion will be made based on the ratios."
 msgstr ""
+"La conversione tra unità di misura può avvenire solo se appartengono alla "
+"stessa categoria. La conversione verrà effettuata in base ai rapporti."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__cost_currency_id
@@ -126,7 +129,7 @@ msgstr "Valuta costo"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__service_tracking
 msgid "Create on Order"
-msgstr ""
+msgstr "Crea all'ordine"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator__create_product_variant
@@ -152,17 +155,17 @@ msgstr "Valuta"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__sale_delay
 msgid "Customer Lead Time"
-msgstr ""
+msgstr "Tempo di consegna cliente"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__supplier_taxes_id
 msgid "Default taxes used when buying the product"
-msgstr ""
+msgstr "Imposte predefinite utilizzate per l'acquisto del prodotto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__taxes_id
 msgid "Default taxes used when selling the product"
-msgstr ""
+msgstr "Imposte predefinite utilizzate per la vendita del prodotto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__uom_id
@@ -184,6 +187,8 @@ msgid ""
 "Delivery lead time, in days. It's the number of days, promised to the "
 "customer, between the confirmation of the sales order and the delivery."
 msgstr ""
+"Tempo di consegna, in giorni. È il numero di giorni, promesso al cliente, "
+"tra la conferma dell'ordine di vendita e la consegna."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__route_ids
@@ -192,6 +197,8 @@ msgid ""
 "of the product: whether it will be bought, manufactured, replenished on "
 "order, etc."
 msgstr ""
+"A seconda dei moduli installati, consente di definire la rotta del prodotto: "
+"se verrà acquistato, prodotto, rifornito su ordine, ecc."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__description
@@ -201,17 +208,17 @@ msgstr "Descrizione"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__description_pickingout
 msgid "Description on Delivery Orders"
-msgstr ""
+msgstr "Descrizione sugli ordini di consegna"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__description_picking
 msgid "Description on Picking"
-msgstr ""
+msgstr "Descrizione sul prelievo"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__description_pickingin
 msgid "Description on Receptions"
-msgstr ""
+msgstr "Descrizione sulle ricezioni"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator_attribute__display_name
@@ -232,6 +239,7 @@ msgstr "Non creare varianti automaticamente"
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__tracking
 msgid "Ensure the traceability of a storable product in your warehouse."
 msgstr ""
+"Garantisce la tracciabilità di un prodotto stoccabile nel proprio magazzino."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__property_account_expense_id
@@ -261,6 +269,8 @@ msgid ""
 "Goods are tangible materials and merchandise you provide.\n"
 "A service is a non-material product you provide."
 msgstr ""
+"I beni sono materiali tangibili e merci forniti.\n"
+"Un servizio è un prodotto immateriale fornito."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator_attribute__id
@@ -271,6 +281,7 @@ msgstr "ID"
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__lot_valuated
 msgid "If checked, the valuation will be specific by Lot/Serial number."
 msgstr ""
+"Se selezionato, la valutazione sarà specifica per numero di lotto/serie."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__property_account_income_id
@@ -280,7 +291,7 @@ msgstr "Conto ricavi"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__property_stock_inventory
 msgid "Inventory Location"
-msgstr ""
+msgstr "Ubicazione di inventario"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__invoice_policy
@@ -329,7 +340,7 @@ msgstr "Prezzo di listino"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__location_id
 msgid "Location"
-msgstr ""
+msgstr "Ubicazione"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__service_type
@@ -504,7 +515,7 @@ msgstr "Prodotto non creato!"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__property_stock_production
 msgid "Production Location"
-msgstr ""
+msgstr "Ubicazione di produzione"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__product_variant_ids
@@ -519,7 +530,7 @@ msgstr "Proprietà"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__purchase_ok
 msgid "Purchase"
-msgstr ""
+msgstr "Acquisti"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__description_purchase
@@ -529,17 +540,17 @@ msgstr "Descrizione acquisto"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__supplier_taxes_id
 msgid "Purchase Taxes"
-msgstr ""
+msgstr "Imposte di acquisto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__uom_po_id
 msgid "Purchase Unit"
-msgstr ""
+msgstr "Unità di acquisto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__expense_policy
 msgid "Re-Invoice Costs"
-msgstr ""
+msgstr "Rifatturazione costi"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__visible_expense_policy
@@ -554,22 +565,22 @@ msgstr "Richiesto"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__responsible_id
 msgid "Responsible"
-msgstr ""
+msgstr "Responsabile"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__route_ids
 msgid "Routes"
-msgstr ""
+msgstr "Rotte"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__has_available_route_ids
 msgid "Routes can be selected on this product"
-msgstr ""
+msgstr "Le rotte possono essere selezionate su questo prodotto"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__sale_ok
 msgid "Sales"
-msgstr ""
+msgstr "Vendite"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__description_sale
@@ -584,7 +595,7 @@ msgstr "Riga ordine di vendita"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__taxes_id
 msgid "Sales Taxes"
-msgstr ""
+msgstr "Imposte di vendita"
 
 #. module: product_variant_configurator
 #: model_terms:ir.ui.view,arch_db:product_variant_configurator.product_variants_view
@@ -613,7 +624,7 @@ msgstr "Sequenza"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__product_tag_ids
 msgid "Tags"
-msgstr ""
+msgstr "Etichette"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__account_tag_ids
@@ -669,6 +680,9 @@ msgid ""
 "This stock location will be used, instead of the default one, as the source "
 "location for stock moves generated by manufacturing orders."
 msgstr ""
+"Questa ubicazione di magazzino verrà utilizzata, al posto di quella "
+"predefinita, come ubicazione di origine per i movimenti di magazzino "
+"generati dagli ordini di produzione."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__property_stock_inventory
@@ -676,6 +690,9 @@ msgid ""
 "This stock location will be used, instead of the default one, as the source "
 "location for stock moves generated when you do an inventory."
 msgstr ""
+"Questa ubicazione di magazzino verrà utilizzata, al posto di quella "
+"predefinita, come ubicazione di origine per i movimenti di magazzino "
+"generati quando si effettua un inventario."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,help:product_variant_configurator.field_product_product__responsible_id
@@ -683,11 +700,13 @@ msgid ""
 "This user will be responsible of the next activities related to logistic "
 "operations for this product."
 msgstr ""
+"Questo utente sarà responsabile delle attività successive relative alle "
+"operazioni logistiche per questo prodotto."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__is_storable
 msgid "Track Inventory"
-msgstr ""
+msgstr "Traccia inventario"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__service_type
@@ -697,7 +716,7 @@ msgstr "Traccia servizio"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__tracking
 msgid "Tracking"
-msgstr ""
+msgstr "Tracciamento"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__uom_id
@@ -712,7 +731,7 @@ msgstr "Nome unità di misura"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__uom_category_id
 msgid "UoM Category"
-msgstr ""
+msgstr "Categoria UdM"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields.selection,name:product_variant_configurator.selection__product_template__no_create_variants__no
@@ -740,11 +759,14 @@ msgid ""
 "Validated expenses, vendor bills, or stock pickings (set up to track costs) "
 "can be invoiced to the customer at either cost or sales price."
 msgstr ""
+"Le spese validate, le fatture fornitore o i prelievi di magazzino "
+"(configurati per tracciare i costi) possono essere fatturati al cliente al "
+"costo o al prezzo di vendita."
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__lot_valuated
 msgid "Valuation by Lot/Serial number"
-msgstr ""
+msgstr "Valutazione per numero di lotto/serie"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_configurator_attribute__value_id
@@ -785,7 +807,7 @@ msgstr "Etichetta unità di misura volume"
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__warehouse_id
 msgid "Warehouse"
-msgstr ""
+msgstr "Magazzino"
 
 #. module: product_variant_configurator
 #: model:ir.model.fields,field_description:product_variant_configurator.field_product_product__weight_uom_name
